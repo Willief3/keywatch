@@ -1,12 +1,10 @@
-def is_age_over_90(age):
-	return age > 90
+import json
 
-keys = [
-    {"name":"Key 1", "age": 90},
-    {"name":"Key 2", "age": 120},
-    {"name":"Key 3", "age": 30},
-    {"name":"Key 4", "age": 96},
-]
+def is_age_over_90(age):
+    return age > 90
+
+with open("sample_keys.json") as file:
+    keys = json.load(file)
 
 for key in keys: 
 	if is_age_over_90(key["age"]): 
