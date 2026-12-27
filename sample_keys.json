@@ -1,6 +1,6 @@
  [
-    {"name":"Key 1", "created": "2026-09-27"},
-    {"name":"Key 2", "created": "2027-10-07"},
-    {"name":"Key 3", "created": "2010-05-06"},
-    {"name":"Key 4", "created": "2027-10-16"}
+    {"name":"Key 1", "created": "2026-11-15", "last_used": "2026-12-20"},
+    {"name":"Key 2", "created": "2026-07-20", "last_used": "2026-12-20"},
+    {"name":"Key 3", "created": "2026-02-06", "last_used": null},
+    {"name":"Key 4", "created": "2026-12-01", "last_used": null}
 ]
