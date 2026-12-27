@@ -1,6 +1,9 @@
 import json
 from datetime import date
 
+def is_root(user):
+    return user == "<root_account>"
+
 def is_age_over_90(age):
     return age > 90
 
@@ -24,6 +27,10 @@ for key in keys:
         findings.append("never used")
     elif is_age_over_90(date_to_age(key["last_used"])):
         findings.append("unused for over 90 days")
+    if key["is_admin"]: 
+        findings.append("admin user")
+    if is_root(key["user"]):
+        findings.append("root account key")
     if findings: 
         print (f"{key['name']}: {findings}")
     else: 
